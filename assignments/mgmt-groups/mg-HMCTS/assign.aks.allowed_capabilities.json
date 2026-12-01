@@ -33,7 +33,8 @@
         "value": [
           "dynakube-oneagent",
           "dynatrace-oneagent",
-          "cortex-agent"
+          "cortex-agent",
+          "azwi-proxy-init"
         ]
       }
     },
