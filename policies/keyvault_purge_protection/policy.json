@@ -26,6 +26,20 @@
       "if": {
         "allOf": [
           {
+            "not": {
+              "allOf": [
+                {
+                  "field": "type",
+                  "equals": "Microsoft.KeyVault/vaults"
+                },
+                {
+                  "field": "Microsoft.KeyVault/vaults/createMode",
+                  "equals": "recover"
+                }
+              ]
+            }
+          },
+          {
             "field": "type",
             "equals": "Microsoft.KeyVault/vaults"
           },
