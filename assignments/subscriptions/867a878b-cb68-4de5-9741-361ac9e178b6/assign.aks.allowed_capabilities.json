@@ -29,7 +29,8 @@
           "dynakube-oneagent",
           "dynatrace-oneagent",
           "cortex-agent",
-          "mirrord-agent"
+          "mirrord-agent",
+          "azwi-proxy-init"
         ]
       }
     },
